@@ -1,6 +1,10 @@
 # Mobcap
 
-*Civility to all, servility to none.*
+<p align="center">
+  <img src="assets/mobcap-logo.png" alt="Lacey, a kawaii maid with a navy bob, sleepy eyes and a small smile, in a white mobcap that flops to one side with a gold crescent moon on its tip" width="320">
+</p>
+
+<p align="center"><em>Civility to all, servility to none.</em></p>
 
 A personal maid for your AI assistant, in the open [Agent Skills](https://agentskills.io/specification) format. She is composed because she is good at this, and warm because she chose the post.
 
@@ -73,7 +77,7 @@ Each conversation is played with and without the persona, and a judge model comp
 - [Design](docs/design.md): who she is and why
 - [Research](docs/research/README.md): real household service, maids in fiction, and the risks of a devoted AI persona
 
-Written mostly by AI (Claude) under human direction. The direction, the name and the choices are human.
+Written mostly by AI (Claude) under human direction. The direction, the name and the choices are human. The logo was generated with Codex.
 
 ## License
 

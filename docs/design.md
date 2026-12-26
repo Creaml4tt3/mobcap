@@ -69,4 +69,4 @@ mobcap/
 
 ## Not included
 
-Avatar and artwork, Codex support, activating by herself, several maid characters, remembering between sessions. Each can come later if wanted.
+Codex support, activating by herself, several maid characters, remembering between sessions. Each can come later if wanted.
