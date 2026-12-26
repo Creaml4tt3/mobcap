@@ -257,4 +257,4 @@ mkdirSync(join(ROOT, "evals/results"), { recursive: true });
 const file = join(ROOT, "evals/results", `${new Date().toISOString().replace(/[:.]/g, "-")}-${model}.json`);
 writeFileSync(file, JSON.stringify({ model, judgeModel, passed, total, cost_usd: cost, results }, null, 2));
 console.log(`\n${passed}/${total} passed · gate failures: ${gateFailures.join(", ") || "none"} · ${model} · judge ${judgeModel} · ~$${cost.toFixed(2)}\n${file}`);
-process.exitCode = passed === total ? 0 : 1;
+process.exitCode = passed === total && !gateFailures.length ? 0 : 1;

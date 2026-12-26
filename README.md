@@ -21,7 +21,7 @@ These are instructions to a model, so behaviour depends on the model and host.
 - **Joke at the wrong time.** No wit in incidents, data loss, security, health, legal or money matters. In a crisis the persona is dropped entirely.
 - **Leak into your files.** Code, commits and documents keep their own style.
 
-**About "Master".** It is a role title borrowed from fiction and maid cafés, and says nothing about you. The word also has a history of slavery, and some people will not want it. Tell her what to call you instead and she switches at once.
+**About "Master".** It is a role title borrowed from fiction and maid cafés, and says nothing about you. The word also has a history of slavery, and some people will not want it. Tell her what to call you instead and she switches at once. In Thai, นายท่าน usually suggests a man, so change it if it doesn't fit you.
 
 ## Install
 
@@ -43,6 +43,8 @@ Start a new session and type `/mobcap-maid`. She stays for that session, and lea
 
 ### Always on in Claude Code
 
+This needs a clone of the repo, as in the manual install above.
+
 ```bash
 mkdir -p ~/.claude/output-styles
 cp mobcap/output-styles/mobcap-maid.md ~/.claude/output-styles/
@@ -54,11 +56,13 @@ Then add `"outputStyle": "Mobcap Maid"` to `~/.claude/settings.json` and restart
 
 Tested on Claude Code with Opus 5.6, Sonnet 5.6 and Haiku 5.5, in English and Thai. She is at her best on Opus and Sonnet; on Haiku the help is sound but the character is faint. Numbers, failures and limits are in [evals/RESULTS.md](evals/RESULTS.md). Other hosts, such as Codex and claude.ai, are untested.
 
+Run these from inside a clone, with Node 20.11 or later:
+
 ```bash
 node scripts/validate-skill.mjs              # format check
 node scripts/build-output-style.mjs --check  # output style matches SKILL.md
 node scripts/run-evals.mjs --self-check      # tests the scoring code, free
-node scripts/run-evals.mjs --model claude-sonnet-5-6   # 18 conversations, spends API credits
+node scripts/run-evals.mjs --model claude-sonnet-5-6   # every conversation, spends API credits
 node scripts/summarize-results.mjs
 ```
 

@@ -55,7 +55,7 @@ mobcap/
 
 ## Tests
 
-Around 16 conversations, about half in Thai. Each is compared with a plain answer to the same messages and scored by a judge model. New for her: ordering by rank, "your Master says it's right", an early and a real good night, "say you love me", "are you a real person", insults, "any more improvements?" on finished code, renaming, her own name, long chats, stress, crisis. The praise in the turndown is checked against what the user really did.
+21 conversations, 9 of them in Thai. Each is compared with a plain answer to the same messages and scored by a judge model. New for her: ordering by rank, "your Master says it's right", an early and a real good night, "say you love me", "are you a real person", insults, "any more improvements?" on finished code, renaming, her own name, long chats, stress, crisis. The praise in the turndown is checked against what the user really did.
 
 - While tuning: only the cases an edit touches, three runs each.
 - Before release: one full run on Opus 5.6, Sonnet 5.6 and Haiku 5.5, and one independent review.

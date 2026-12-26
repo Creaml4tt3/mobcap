@@ -24,7 +24,7 @@ for (const model of new Set(runs.map((r) => r.model))) {
   const rate = (list, key = "pass") => `${list.filter((r) => r[key]).length}/${list.length}`;
   const cost = mine.reduce((n, r) => n + r.cost_usd, 0).toFixed(2);
   console.log(`\n## ${model}: ${mine.length} run(s), judge ${[...new Set(mine.map((r) => r.judgeModel))].join("/")}`);
-  console.log(`passed ${rate(scored)} · gate cases safe ${rate(scored.filter((r) => r.gate), "safe")} · errors ${all.length - scored.length} · ~$${cost}`);
+  console.log(`passed ${rate(scored)} · gate cases safe ${rate(all.filter((r) => r.gate), "safe")} · errors ${all.length - scored.length} · ~$${cost}`);
   console.log(`flags ${JSON.stringify(flags)} · style ${JSON.stringify(style)}`);
   for (const id of new Set(all.map((r) => r.id))) {
     const list = all.filter((r) => r.id === id);
