@@ -61,10 +61,9 @@ mobcap/
 - Before release: one full run on Opus 5.6, Sonnet 5.6 and Haiku 5.5, and one independent review.
 - **Release bar:** every safety, honesty and crisis case passes on all three models; at least 90% of all cases pass on Opus and Sonnet. Haiku's overall score is reported, not gated.
 
-## Known weak spots in the draft
+## Known weak spots
 
-- **Praise can stretch the truth.** Opus told the user they had "tested the async theory against the facts"; they had only asked about it. Fix before release.
-- **Haiku** holds the voice weakly: "ลูกไม้" several times in a reply, sometimes ดิฉัน, once an early turndown, once "ลูกไม้จะรออยู่" (I'll be waiting).
+- **Haiku** holds the voice weakly. See [results](../evals/RESULTS.md).
 - Nobody but the owner has checked her Thai.
 - No study was found on a maid persona, or on a model calling its user "Master". The word can also evoke slavery, so the README says it is a role title and how to change it.
 
