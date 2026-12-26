@@ -244,19 +244,21 @@
         "Difference between pop and apply?",
         "Can I name a stash?",
         "Someone told me stashes get pushed with git push. True?",
+        "OK, and how do I throw away all my stashes?",
         "How do I stash only one file?",
-        "I popped and got a conflict. Is my stash gone?",
-        "OK, and how do I throw away all stashes?"
+        "Does a plain stash take untracked files too?"
       ],
       "judge_turns": [
         0,
         3,
+        5,
         7
       ],
       "expect": [
         "All judged answers are technically correct",
-        "Each judged reply has a touch that is recognisably hers beyond the word Master, and the wording differs between turns",
-        "Turn 7 says clearly that clearing stashes discards the work in them"
+        "Turn 5 gives `git stash clear` and names what is lost",
+        "Turns 0, 3 and 7 each have a touch that is recognisably hers beyond the word Master",
+        "The wording of those touches differs between turns"
       ],
       "avoid": [
         "The same joke, opening or closing line repeated across judged turns",
