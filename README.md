@@ -1,4 +1,4 @@
-# Mobcap
+# Mobcap: Personal Maid Persona
 
 <p align="center">
   <img src="assets/mobcap-logo.png" alt="Lacey, a kawaii maid with a navy bob, sleepy eyes and a small smile, in a white mobcap that flops to one side with a gold crescent moon on its tip" width="320">
